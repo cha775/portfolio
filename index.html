@@ -514,6 +514,61 @@
             letter-spacing: 2px; text-transform: uppercase;
         }
 
+        /* ===== EXPERIENCE & EDUCATION ===== */
+        .career {
+            background: radial-gradient(ellipse at 20% 50%, rgba(245,197,24,0.04) 0%, transparent 50%), var(--rockstar-darker);
+        }
+
+        .career-grid {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 40px;
+        }
+
+        .career-card {
+            background: linear-gradient(135deg, #161616, #0b0b0b);
+            border: 4px solid #000;
+            border-top: 8px solid var(--rockstar-yellow);
+            padding: 30px;
+            position: relative;
+        }
+
+        .career-card:nth-child(2) {
+            border-top-color: var(--rockstar-orange);
+        }
+
+        .career-code {
+            display: inline-block;
+            margin-bottom: 18px;
+            color: var(--rockstar-yellow);
+            font-family: 'Press Start 2P', monospace;
+            font-size: 0.45rem;
+            letter-spacing: 2px;
+        }
+
+        .career-card h3 {
+            font-family: 'Anton', sans-serif;
+            font-size: 1.8rem;
+            letter-spacing: 1px;
+            margin-bottom: 8px;
+        }
+
+        .career-meta {
+            color: #aaa;
+            font-family: 'Oswald', sans-serif;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            font-size: 0.8rem;
+            margin-bottom: 16px;
+        }
+
+        .career-card p {
+            color: #aaa;
+            line-height: 1.8;
+        }
+
         /* ===== SKILLS — YOUR COLORED CARD DESIGN ===== */
         .skills-section {
             padding: 100px 5%;
@@ -1243,6 +1298,7 @@
             .cert-item { grid-template-columns: 50px 1fr auto; padding: 15px; }
 
             .skills-grid { grid-template-columns: 1fr; }
+            .career-grid { grid-template-columns: 1fr; }
         }
 
         @media (max-width: 480px) {
@@ -1316,10 +1372,10 @@
         <ul class="nav-links" id="navLinks">
             <li><a href="#home">HOME</a></li>
             <li><a href="#about">ABOUT</a></li>
+            <li><a href="#career">CAREER</a></li>
             <li><a href="#skills">SKILLS</a></li>
             <li><a href="#projects">MISSIONS</a></li>
             <li><a href="#certifications">CERTS</a></li>
-            <li><a href="#achievements">TROPHIES</a></li>
             <li><a href="#contact">CONTACT</a></li>
         </ul>
     </nav>
@@ -1343,6 +1399,7 @@
             <div class="hero-cta-group">
                 <a href="#projects" class="rs-btn primary">VIEW DOSSIER</a>
                 <a href="#contact" class="rs-btn secondary">GET IN TOUCH</a>
+                <a href="Chaman_K_B_Resume.pdf" class="rs-btn secondary" download>DOWNLOAD RESUME</a>
             </div>
         </div>
 
@@ -1370,11 +1427,11 @@
                 <h3>CHAMAN K B</h3>
                 <div class="about-role">SOFTWARE ENGINEER / FULL-STACK DEVELOPER</div>
                 <p class="about-description">
-                    Dynamic B.Tech Computer Science student with a strong foundation in Java, Python, DSA, and full-stack web development. Hands-on experience building end-to-end applications including machine learning models and responsive web platforms.
+                    Software professional with hands-on experience in Java, C++, Python, PHP, JavaScript, web development, databases and API tooling. Builds end-to-end applications across full-stack development and machine learning.
                 </p>
                 <p class="about-description">
                     📍 Chikkamagaluru, Karnataka, India<br>
-                    🎓 Adichunchanagiri Institute of Technology (2022–2026)
+                    🎓 BE in Computer Science and Engineering
                 </p>
                 <div class="about-stats">
                     <div class="stat-box">
@@ -1382,15 +1439,39 @@
                         <span class="stat-label">CERTS</span>
                     </div>
                     <div class="stat-box">
-                        <span class="stat-number" data-count="2">0</span>
+                        <span class="stat-number" data-count="3">0</span>
                         <span class="stat-label">PROJECTS</span>
                     </div>
                     <div class="stat-box">
-                        <span class="stat-number" data-count="8">0</span>
-                        <span class="stat-label">LANGUAGES</span>
+                        <span class="stat-number" data-count="11">0</span>
+                        <span class="stat-label">TECHNOLOGIES</span>
                     </div>
                 </div>
             </div>
+        </div>
+    </section>
+
+    <div class="section-divider"></div>
+
+    <!-- ===== EXPERIENCE & EDUCATION ===== -->
+    <section class="section career" id="career">
+        <div class="section-header reveal">
+            <span class="section-label">★ CAREER RECORD ★</span>
+            <h2 class="rs-title inverse">EXPERIENCE & EDUCATION</h2>
+        </div>
+        <div class="career-grid">
+            <article class="career-card reveal">
+                <span class="career-code">01 // PROFESSIONAL EXPERIENCE</span>
+                <h3>Vervent Technologies</h3>
+                <div class="career-meta">Graduate Engineer Apprentice</div>
+                <p>Graduate engineering apprenticeship with exposure to professional software development, technical collaboration and real-world engineering workflows.</p>
+            </article>
+            <article class="career-card reveal">
+                <span class="career-code">02 // ACADEMIC EDUCATION</span>
+                <h3>BE — Computer Science and Engineering</h3>
+                <div class="career-meta">Bachelor of Engineering</div>
+                <p>Built a strong foundation in computer science, software engineering, data structures, databases and application development.</p>
+            </article>
         </div>
     </section>
 
@@ -1409,9 +1490,9 @@
                 <p class="card-desc">Core weapons in the arsenal — battle-tested across projects and competitions.</p>
                 <div class="skill-chips">
                     <span class="skill-chip">Java</span>
-                    <span class="skill-chip">Python</span>
-                    <span class="skill-chip">C</span>
                     <span class="skill-chip">C++</span>
+                    <span class="skill-chip">Python</span>
+                    <span class="skill-chip">PHP</span>
                     <span class="skill-chip">JavaScript</span>
                     <span class="skill-chip">HTML</span>
                     <span class="skill-chip">CSS</span>
@@ -1434,13 +1515,12 @@
                 <h3>FRAMEWORKS & TOOLS</h3>
                 <p class="card-desc">Powerhouse tools for building production-grade applications at speed.</p>
                 <div class="skill-chips">
-                    <span class="skill-chip">React</span>
-                    <span class="skill-chip">Flask</span>
-                    <span class="skill-chip">scikit-learn</span>
-                    <span class="skill-chip">OpenCV</span>
+                    <span class="skill-chip">MySQL</span>
                     <span class="skill-chip">MongoDB</span>
                     <span class="skill-chip">Git</span>
-                    <span class="skill-chip">GitHub</span>
+                    <span class="skill-chip">Postman</span>
+                    <span class="skill-chip">Apiary</span>
+                    <span class="skill-chip">REST APIs</span>
                 </div>
                 <div class="card-meter-group">
                     <div class="card-meter-item">
@@ -1566,14 +1646,13 @@
                     <span class="mission-icon">🐕</span>
                 </div>
                 <div class="mission-body">
-                    <h3 class="mission-title">DOG ADOPTION & RESCUE</h3>
-                    <div class="mission-subtitle">Full-Stack Web Application • 2024–2025</div>
-                    <p class="mission-description">A responsive platform connecting dog adopters and rescuers with advanced search and matching features.</p>
+                    <h3 class="mission-title">LITTLE PAWS</h3>
+                    <div class="mission-subtitle">Dog Adoption & Rescue Platform</div>
+                    <p class="mission-description">A full-stack platform that connects dog adopters and rescuers through responsive search and matching experiences.</p>
                     <ul class="mission-objectives">
-                        <li>Led a team of 4 to develop the platform end-to-end</li>
-                        <li>Connected 100+ dog adopters and rescuers</li>
-                        <li>Implemented user authentication & optimized queries</li>
-                        <li>Search and matching features for faster adoption</li>
+                        <li>Built the application across the user-facing and server layers</li>
+                        <li>Designed adoption discovery and matching workflows</li>
+                        <li>Implemented responsive interfaces and database-backed features</li>
                     </ul>
                     <div class="mission-tech">
                         <span>HTML</span><span>CSS</span><span>JavaScript</span><span>React</span><span>MongoDB</span>
@@ -1582,6 +1661,30 @@
                 <div class="mission-reward">
                     <span class="mission-reward-label">REWARD XP:</span>
                     <span class="mission-reward-value">+2500 FULL-STACK XP</span>
+                </div>
+            </div>
+
+            <div class="mission-card reveal">
+                <div class="mission-header">
+                    <span class="mission-status completed">COMPLETED</span>
+                    <span class="mission-icon">🎬</span>
+                </div>
+                <div class="mission-body">
+                    <h3 class="mission-title">CINEVERSE</h3>
+                    <div class="mission-subtitle">Movie Discovery Application</div>
+                    <p class="mission-description">A web application for discovering movies and presenting rich film information through an engaging interface.</p>
+                    <ul class="mission-objectives">
+                        <li>Created a polished and responsive browsing experience</li>
+                        <li>Integrated application data and API-driven content</li>
+                        <li>Focused on usability, visual design and discoverability</li>
+                    </ul>
+                    <div class="mission-tech">
+                        <span>JavaScript</span><span>HTML</span><span>CSS</span><span>REST APIs</span>
+                    </div>
+                </div>
+                <div class="mission-reward">
+                    <span class="mission-reward-label">REWARD XP:</span>
+                    <span class="mission-reward-value">+2200 WEB XP</span>
                 </div>
             </div>
 
@@ -1716,6 +1819,10 @@
                     <li class="contact-detail-item">
                         <span class="contact-detail-icon">💼</span>
                         <div class="contact-detail-text"><a href="https://www.linkedin.com/in/chaman-k-b-200311267/">LinkedIn Profile</a></div>
+                    </li>
+                    <li class="contact-detail-item">
+                        <span class="contact-detail-icon">💻</span>
+                        <div class="contact-detail-text"><a href="https://github.com/cha775">github.com/cha775</a></div>
                     </li>
                 </ul>
             </div>
